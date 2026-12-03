@@ -1,6 +1,0 @@
-(library
- (name netgen)
- (public_name http_pirc.netgen)
- (instrumentation
-  (backend bisect_ppx))
- (libraries ast_core))
